@@ -6,12 +6,8 @@
     "chessease": "bin/chessease.js",
     "chessebots": "bin/chessebots.js"
   },
-  "scripts": {
-    "postinstall": "node scripts/postinstall.js"
-  },
   "files": [
     "bin/",
-    "scripts/",
     "chess_ease.py",
     "bot_vs_bot.py",
     "bot_vs_bot_screen.py",
@@ -19,7 +15,14 @@
     "requirements.txt",
     "README.md"
   ],
-  "keywords": ["chess", "stockfish", "screen", "bot"],
+  "keywords": [
+    "chess",
+    "stockfish",
+    "screen",
+    "bot"
+  ],
   "license": "UNLICENSED",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
