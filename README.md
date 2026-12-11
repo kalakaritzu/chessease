@@ -12,6 +12,16 @@ in games against real people: that breaks every site's fair-play rules.
 
 Stockfish lives in `stockfish/stockfish/`.
 
+## Install with the installer (Windows, nothing needed first)
+
+Run `ChessEaseInstaller.exe` (build it with `installer\build.cmd`). It checks the computer, installs what is
+missing (Python, the Python libraries, Stockfish), adds the `chessease` and `chessebots` commands, tests them,
+and when something cannot be fixed it explains the problem in plain words and what to do. Run it with
+`--check` to only look for problems, `--uninstall` to remove everything, `--dir C:\ChessEase` to choose the folder.
+Everything goes into `%LOCALAPPDATA%\ChessEase` and its log is `install-log.txt` there. Windows may warn
+about an unknown publisher ("More info", then "Run anyway"), and some antivirus programs distrust
+unsigned installers.
+
 ## Install with npm
 
     npm install -g https://github.com/kalakaritzu/chessease/archive/refs/heads/main.tar.gz
