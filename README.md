@@ -14,10 +14,11 @@ Stockfish lives in `stockfish/stockfish/`.
 
 ## Install with npm
 
-    npm install -g chessease        # or: npm install -g github:kalakaritzu/chessease
+    npm install -g https://github.com/kalakaritzu/chessease/archive/refs/heads/main.tar.gz
     chessease setup
 
-Only Node.js is needed. `chessease setup` (it also runs by itself the first time you start the
+Only Node.js is needed (not git). If PowerShell says running scripts is disabled, run
+`Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` once, or use Command Prompt. `chessease setup` (it also runs by itself the first time you start the
 program) checks for Python 3.9+, its libraries and Stockfish, and installs whatever is missing after
 asking: Python through winget (the Windows package manager), the libraries with pip, and Stockfish
 as the official release from GitHub, checked against the SHA-256 checksum GitHub publishes for it.
