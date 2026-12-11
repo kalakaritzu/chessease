@@ -1,0 +1,25 @@
+{
+  "name": "chessease",
+  "version": "1.0.0",
+  "description": "Reads a chess board off your screen, asks Stockfish for the best move and can click it. For practice and games against bots.",
+  "bin": {
+    "chessease": "bin/chessease.js",
+    "chessebots": "bin/chessebots.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "files": [
+    "bin/",
+    "scripts/",
+    "chess_ease.py",
+    "bot_vs_bot.py",
+    "bot_vs_bot_screen.py",
+    "bot_vs_bot_worst.py",
+    "requirements.txt",
+    "README.md"
+  ],
+  "keywords": ["chess", "stockfish", "screen", "bot"],
+  "license": "UNLICENSED",
+  "engines": { "node": ">=16" }
+}

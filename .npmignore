@@ -1,0 +1,8 @@
+stockfish/
+templates.npz
+config.json
+debug/
+__pycache__/
+*.pyc
+node_modules/
+*.tgz

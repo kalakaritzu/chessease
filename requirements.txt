@@ -1,0 +1,7 @@
+mss
+opencv-python
+numpy
+pyautogui
+python-chess
+keyboard
+pillow
