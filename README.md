@@ -14,12 +14,16 @@ Stockfish lives in `stockfish/stockfish/`.
 
 ## Install with npm
 
-    npm install -g chessease
+    npm install -g chessease        # or: npm install -g github:kalakaritzu/chessease
+    chessease setup
 
-This gives you the `chessease` and `chessebots` commands. It needs Python 3.9+ (the Python libraries
-install themselves on first run) and Stockfish on your PATH, or `CHESSEASE_STOCKFISH` set to the
-stockfish executable. What you teach it (`chessease learn`) is saved in `~/.chessease`, so upgrading
-never loses it (`CHESSEASE_HOME` changes that folder).
+Only Node.js is needed. `chessease setup` (it also runs by itself the first time you start the
+program) checks for Python 3.9+, its libraries and Stockfish, and installs whatever is missing after
+asking: Python through winget (the Windows package manager), the libraries with pip, and Stockfish
+as the official release from GitHub, checked against the SHA-256 checksum GitHub publishes for it.
+Windows is what it is built and tested on. What you teach it (`chessease learn`) is saved in
+`~/.chessease`, so upgrading never loses it. Settings: `CHESSEASE_HOME` (that folder),
+`CHESSEASE_STOCKFISH` (use this engine), `CHESSEASE_YES=1` (do not ask before installing).
 
 ## Run from anywhere
 

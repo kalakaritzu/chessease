@@ -50,6 +50,12 @@ def _engine_path():
     bundled = HERE / "stockfish" / "stockfish" / "stockfish-windows-x86-64-universal.exe"
     if bundled.exists():
         return bundled
+    try:   # downloaded by "chessease setup"
+        saved = Path((DATA / "engine.txt").read_text().strip())
+        if saved.exists():
+            return saved
+    except OSError:
+        pass
     found = shutil.which("stockfish")
     return Path(found) if found else bundled
 
